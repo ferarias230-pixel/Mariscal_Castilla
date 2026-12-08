@@ -1,0 +1,10 @@
+{
+  "name": "practica02-backend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "API REST que conecta el frontend de React con la base de datos mariscal_castilla (MySQL/MariaDB)",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
