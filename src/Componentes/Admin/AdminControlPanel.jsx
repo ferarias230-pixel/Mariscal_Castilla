@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useCallback, useRef } from "react";
 import { useNavigate } from "react-router-dom";
 import { adminAPI, uploadsAPI, urlImagenCompleta } from "../../api";
-import EditarUsuario from "../EditarUsuario/EditarUsuario";
+import EditarUsuario from "../Editarusuario/EditarUsuario";
 import Swal from "sweetalert2";
 
 const DB_NAME = "mariscal";
