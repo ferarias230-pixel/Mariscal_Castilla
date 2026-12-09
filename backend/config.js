@@ -14,7 +14,7 @@ export const dbConfig = {
 export const serverConfig = {
   port: process.env.PORT || 4000,
   // Origen permitido para CORS (URL donde corre el frontend con Vite)
-  corsOrigin: process.env.CORS_ORIGIN || "http://localhost:5173",
+  corsOrigin: process.env.CORS_ORIGIN || "https://mariscal-castilla.ferarias230.workers.dev",
   // Clave maestra requerida para poder crear una cuenta de administrador.
   // Cámbiala por algo propio antes de usar esto en producción.
   adminSetupKey: process.env.ADMIN_SETUP_KEY || "MC2026-ADMIN",
