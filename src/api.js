@@ -2,7 +2,7 @@
 // Punto único de conexión entre el frontend (React) y el backend (Node + MySQL).
 // Si despliegas el backend en otro dominio/puerto, solo cambia API_URL.
 
-export const API_URL = "http://localhost:4000/api";
+export const API_URL = "https://mariscal-castilla.onrender.com/api";
 
 async function request(path, options = {}) {
   const res = await fetch(`${API_URL}${path}`, {

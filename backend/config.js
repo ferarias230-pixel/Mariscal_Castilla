@@ -3,12 +3,13 @@
 // Ajusta estos valores según tu entorno local (XAMPP/Laragon/WAMP, etc.)
 
 export const dbConfig = {
-  host: process.env.DB_HOST || "127.0.0.1",
-  port: process.env.DB_PORT || 3306,
+  host: process.env.DB_HOST || "localhost",
+  port: Number(process.env.DB_PORT) || 3306,
   user: process.env.DB_USER || "root",
-  password: process.env.DB_PASSWORD || "", // en XAMPP normalmente está vacío
+  password: process.env.DB_PASSWORD || "",
   database: process.env.DB_NAME || "mariscal",
 };
+
 
 export const serverConfig = {
   port: process.env.PORT || 4000,
