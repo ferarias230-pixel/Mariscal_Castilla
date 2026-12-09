@@ -6,5 +6,8 @@
   "description": "API REST que conecta el frontend de React con la base de datos mariscal_castilla (MySQL/MariaDB)",
   "scripts": {
     "start": "node server.js"
+  },
+  "dependencies": {
+    "mysql2": "^3.26.1"
   }
 }
